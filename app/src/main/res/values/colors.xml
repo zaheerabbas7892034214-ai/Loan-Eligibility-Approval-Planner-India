@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Professional Corporate Colors - Minimal and Clean -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_variant">#0D47A1</color>
+    <color name="secondary">#455A64</color>
+    <color name="secondary_variant">#37474F</color>
+    
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#C62828</color>
+    
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#212121</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Risk Colors -->
+    <color name="risk_safe">#2E7D32</color>
+    <color name="risk_moderate">#F57C00</color>
+    <color name="risk_high">#D32F2F</color>
+    <color name="risk_rejected">#B71C1C</color>
+    
+    <!-- UI Elements -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    
+    <!-- Pro Feature -->
+    <color name="pro_overlay">#80000000</color>
+    <color name="pro_accent">#FFB300</color>
+</resources>

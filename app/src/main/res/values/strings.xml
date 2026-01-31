@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Loan Eligibility &amp; Approval Planner – India</string>
+    
+    <!-- Navigation -->
+    <string name="nav_input">Input</string>
+    <string name="nav_result">Result</string>
+    
+    <!-- Input Screen -->
+    <string name="input_title">Loan Eligibility Calculator</string>
+    <string name="monthly_income">Monthly Net Income (₹)</string>
+    <string name="existing_emis">Existing EMIs (₹)</string>
+    <string name="fixed_expenses">Fixed Monthly Expenses (₹)</string>
+    <string name="credit_score">Credit Score</string>
+    <string name="desired_loan">Desired Loan Amount (₹)</string>
+    <string name="loan_tenure">Loan Tenure (Months)</string>
+    <string name="interest_rate">Interest Rate (%)</string>
+    <string name="calculate">Calculate Eligibility</string>
+    <string name="field_required">This field is required</string>
+    <string name="invalid_value">Invalid value</string>
+    
+    <!-- Result Screen -->
+    <string name="result_title">Loan Eligibility Report</string>
+    <string name="emi_label">Monthly EMI</string>
+    <string name="dti_label">Debt-to-Income Ratio</string>
+    <string name="disposable_income_label">Disposable Income</string>
+    <string name="risk_classification_label">Risk Classification</string>
+    <string name="approval_probability_label">Approval Probability</string>
+    <string name="max_safe_loan_label">Maximum Safe Loan Amount</string>
+    <string name="financial_tips_label">Financial Improvement Tips</string>
+    <string name="calculate_new">Calculate New Scenario</string>
+    
+    <!-- Risk Classifications -->
+    <string name="risk_safe">Safe</string>
+    <string name="risk_moderate">Moderate</string>
+    <string name="risk_high">High Risk</string>
+    <string name="risk_rejected">Likely Rejected</string>
+    
+    <!-- Pro Features -->
+    <string name="pro_feature">Pro Feature</string>
+    <string name="unlock_pro">Unlock Pro Features</string>
+    <string name="pro_feature_locked">This feature requires Pro subscription</string>
+    <string name="compare_scenarios">Compare Different Scenarios</string>
+    <string name="save_borrowers">Save Multiple Borrowers</string>
+    <string name="generate_pdf">Generate PDF Report</string>
+    <string name="unlock_now">Unlock Now</string>
+    <string name="pro_unlocked">Pro Features Unlocked!</string>
+    <string name="billing_unavailable">Billing service unavailable</string>
+    <string name="purchase_failed">Purchase failed. Please try again.</string>
+    
+    <!-- Tips -->
+    <string name="tip_reduce_debt">Consider reducing existing debts to improve your eligibility.</string>
+    <string name="tip_increase_income">Increasing your monthly income will significantly improve approval chances.</string>
+    <string name="tip_improve_credit">Work on improving your credit score for better loan terms.</string>
+    <string name="tip_reduce_expenses">Reducing fixed expenses can free up more income for loan repayment.</string>
+    <string name="tip_longer_tenure">Consider a longer tenure to reduce monthly EMI burden.</string>
+    <string name="tip_lower_amount">Requesting a lower loan amount will improve approval probability.</string>
+</resources>
